@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Planos de Saúde para CNPJ e Pessoa Física | Cotação Rápida</title>
+  <meta name="description" content="Economize no seu plano de saúde. Cotações rápidas para CNPJ e Pessoa Física. Suporte humano, múltiplas operadoras e condições especiais para empresas e MEI." />
+  <meta name="format-detection" content="telephone=no" />
+  <meta property="og:title" content="Planos de Saúde para CNPJ e Pessoa Física" />
+  <meta property="og:description" content="Cotações rápidas e sem custo. Até 40% de economia para CNPJ e PF." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta property="og:url" content="https://www.instagram.com/jaquelinerglife/" />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- TailwindCSS CDN para agilizar o desenvolvimento -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#0ea5e9', dark: '#0284c7' },
+            accent: '#22c55e',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "InsuranceAgency",
+    "name": "RG Life Consultoria",
+    "url": "https://www.instagram.com/jaquelinerglife/",
+    "areaServed": "Brasil",
+    "serviceType": "Planos de Saúde",
+    "telephone": "+55 21 98985-6421"
+  }
+  </script>
+
+  <style>
+    /* Animação suave */
+    .fade-up { opacity: 0; transform: translateY(8px); animation: fadeUp .6s ease-out forwards; }
+    @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+    .glass { background: rgba(255,255,255,.75); backdrop-filter: blur(8px); }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(2,132,199,.15); }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <!-- Barra topo -->
+  <header class="bg-white/80 sticky top-0 z-30 border-b border-slate-200 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-2xl bg-primary/10 grid place-items-center text-primary font-bold">RG</div>
+        <div class="leading-tight">
+          <p class="font-semibold">RG Life Consultoria</p>
+          <p class="text-xs text-slate-500">Planos de Saúde • CNPJ & Pessoa Física</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#beneficios" class="hover:text-primary">Benefícios</a>
+        <a href="#operadoras" class="hover:text-primary">Operadoras</a>
+        <a href="#planos" class="hover:text-primary">Planos</a>
+        <a href="#depoimentos" class="hover:text-primary">Depoimentos</a>
+        <a href="#faq" class="hover:text-primary">Dúvidas</a>
+      </nav>
+      <a href="#cotacao" class="hidden md:inline-block px-4 py-2 rounded-xl bg-primary text-white hover:bg-primary-dark transition">Quero cotar</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-cyan-100 via-white to-sky-100"></div>
+    <div class="relative max-w-7xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div class="fade-up">
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Plano de Saúde ideal para <span class="text-primary">CNPJ</span> e <span class="text-primary">Pessoa Física</span></h1>
+        <p class="mt-4 text-lg text-slate-600">Cotações rápidas com as principais operadoras. Condições especiais para empresas, MEI e famílias. Economize até <span class="font-semibold">40%</span> mantendo a qualidade de atendimento.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-3 text-sm">
+          <li class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-accent"></span>Atendimento humano e consultivo</li>
+          <li class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-accent"></span>Carência reduzida em planos elegíveis</li>
+          <li class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-accent"></span>Rede ampla e hospitais de referência</li>
+          <li class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-accent"></span>WhatsApp em até 1 minuto</li>
+        </ul>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#cotacao" class="px-6 py-3 rounded-xl bg-primary text-white hover:bg-primary-dark shadow-soft">Fazer cotação</a>
+          <a id="cta-wpp-hero" href="#" class="px-6 py-3 rounded-xl border border-slate-300 hover:border-primary hover:text-primary transition">Falar no WhatsApp</a>
+        </div>
+        <p class="mt-2 text-xs text-slate-500">Sem custo e sem compromisso. Você decide se quer seguir com a contratação.</p>
+      </div>
+      <div class="fade-up">
+        <div class="glass shadow-soft rounded-3xl p-6 md:p-8">
+          <h2 class="text-xl font-bold mb-4">Simule agora</h2>
+          <form id="lead-form" class="grid grid-cols-1 gap-4" novalidate>
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm">Nome *</label>
+                <input required type="text" name="nome" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Seu nome completo" />
+              </div>
+              <div>
+                <label class="text-sm">WhatsApp *</label>
+                <input required type="tel" name="whatsapp" maxlength="16" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="(21) 99999-9999" />
+              </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm">E-mail *</label>
+                <input required type="email" name="email" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="voce@email.com" />
+              </div>
+              <div>
+                <label class="text-sm">Você é *</label>
+                <select required name="tipo" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary">
+                  <option value="">Selecione</option>
+                  <option value="cnpj">CNPJ (Empresa/MEI)</option>
+                  <option value="pf">Pessoa Física</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm">Documento *</label>
+                <input required type="text" name="doc" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="CPF ou CNPJ" />
+              </div>
+              <div>
+                <label class="text-sm">Qtd. de vidas</label>
+                <input type="number" name="vidas" min="1" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Ex: 3" />
+              </div>
+            </div>
+            <div>
+              <label class="text-sm">Preferência de operadora</label>
+              <select name="operadora" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary">
+                <option value="">Sem preferência</option>
+                <option>SulAmérica</option>
+                <option>Bradesco Saúde</option>
+                <option>Porto</option>
+                <option>Amil</option>
+                <option>Unimed</option>
+                <option>Golden Cross</option>
+                <option>NotreDame Intermédica</option>
+              </select>
+            </div>
+            <div class="flex items-start gap-2 text-xs text-slate-600">
+              <input id="lgpd" type="checkbox" required class="mt-1" />
+              <label for="lgpd">Autorizo o contato conforme a <a href="#lgpd-sec" class="underline">Política de Privacidade (LGPD)</a>.</label>
+            </div>
+            <button class="mt-2 w-full px-5 py-3 rounded-xl bg-primary text-white font-semibold hover:bg-primary-dark transition">Receber cotação grátis</button>
+            <p class="text-xs text-slate-500">Tempo médio de resposta: 5 a 15 minutos úteis.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos / Operadoras -->
+  <section id="operadoras" class="py-10 md:py-14 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="text-sm text-slate-500 mb-3">Trabalhamos com as principais operadoras</p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 items-center">
+        <!-- Substitua por logos oficiais se tiver autorização/licenças -->
+        <div class="h-14 grid place-items-center rounded-xl border bg-slate-50">SulAmérica</div>
+        <div class="h-14 grid place-items-center rounded-xl border bg-slate-50">Bradesco</div>
+        <div class="h-14 grid place-items-center rounded-xl border bg-slate-50">Porto</div>
+        <div class="h-14 grid place-items-center rounded-xl border bg-slate-50">Amil</div>
+        <div class="h-14 grid place-items-center rounded-xl border bg-slate-50">Unimed</div>
+        <div class="h-14 grid place-items-center rounded-xl border bg-slate-50">Golden</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefícios -->
+  <section id="beneficios" class="py-14">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Por que cotar com a gente?</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <h3 class="font-bold">Economia real</h3>
+          <p class="text-slate-600 mt-1">Comparativo entre operadoras e categorias. Encontre o melhor custo-benefício.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <h3 class="font-bold">Sem dor de cabeça</h3>
+          <p class="text-slate-600 mt-1">Cuidamos da portabilidade, inclusão de vidas e pós-venda completo.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <h3 class="font-bold">Atendimento ágil</h3>
+          <p class="text-slate-600 mt-1">WhatsApp e ligação. Profissional dedicado para sua cotação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Planos cards -->
+  <section id="planos" class="py-14 bg-slate-100/70">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Planos para cada necessidade</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border p-6 flex flex-col">
+          <p class="text-xs uppercase tracking-wider text-slate-500">Pessoa Física</p>
+          <h3 class="mt-1 font-bold text-lg">Família Essencial</h3>
+          <p class="mt-2 text-slate-600">Rede regional, coparticipação opcional, ótimo custo.</p>
+          <ul class="mt-4 text-sm space-y-1">
+            <li>• Rede credenciada ampla</li>
+            <li>• Ambulatorial + hospitalar com obstetrícia</li>
+            <li>• Telemedicina 24h</li>
+          </ul>
+          <a href="#cotacao" class="mt-5 inline-block px-4 py-2 rounded-xl bg-primary text-white text-sm text-center">Cotar PF</a>
+        </div>
+        <div class="bg-white rounded-2xl border p-6 flex flex-col ring-2 ring-accent">
+          <p class="text-xs uppercase tracking-wider text-slate-500">CNPJ • Destaque</p>
+          <h3 class="mt-1 font-bold text-lg">Empresarial Plus</h3>
+          <p class="mt-2 text-slate-600">Condições especiais para MEI e pequenas empresas a partir de 2 vidas.</p>
+          <ul class="mt-4 text-sm space-y-1">
+            <li>• Carências reduzidas</li>
+            <li>• Gestão de dependentes</li>
+            <li>• Rede premium</li>
+          </ul>
+          <a href="#cotacao" class="mt-5 inline-block px-4 py-2 rounded-xl bg-primary text-white text-sm text-center">Cotar CNPJ</a>
+        </div>
+        <div class="bg-white rounded-2xl border p-6 flex flex-col">
+          <p class="text-xs uppercase tracking-wider text-slate-500">Executivo</p>
+          <h3 class="mt-1 font-bold text-lg">Premium Nacional</h3>
+          <p class="mt-2 text-slate-600">Cobertura nacional e hospitais de referência.</p>
+          <ul class="mt-4 text-sm space-y-1">
+            <li>• Apartamento</li>
+            <li>• Reembolso ampliado</li>
+            <li>• Check-up anual</li>
+          </ul>
+          <a href="#cotacao" class="mt-5 inline-block px-4 py-2 rounded-xl bg-primary text-white text-sm text-center">Quero saber mais</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prova Social -->
+  <section id="depoimentos" class="py-14">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <p class="text-sm">“Conseguimos reduzir 32% do custo mantendo rede semelhante. Atendimento muito atencioso.”</p>
+          <p class="mt-3 text-xs text-slate-500">— Carla M., Administradora</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <p class="text-sm">“Migração sem estresse e inclusão dos colaboradores em 48h. Recomendo.”</p>
+          <p class="mt-3 text-xs text-slate-500">— João P., MEI</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <p class="text-sm">“Fechamos para a família toda via WhatsApp. Rápido e claro.”</p>
+          <p class="mt-3 text-xs text-slate-500">— Jéssica R., Pessoa Física</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Secundária -->
+  <section id="cotacao" class="py-16 bg-gradient-to-br from-white to-sky-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">Pronto(a) para economizar?</h2>
+        <p class="mt-3 text-slate-600">Preencha o formulário ou chame no WhatsApp. Nossa consultoria é gratuita e 100% personalizada para o seu perfil.</p>
+        <ul class="mt-4 text-sm space-y-1 text-slate-600">
+          <li>• Envio de 2 a 4 opções de plano</li>
+          <li>• Comparativo claro de coberturas</li>
+          <li>• Orientação sobre carências e reembolso</li>
+        </ul>
+        <a id="cta-wpp-section" href="#" class="mt-6 inline-block px-6 py-3 rounded-xl bg-accent text-white hover:opacity-90">Falar no WhatsApp agora</a>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border shadow-soft">
+        <h3 class="font-bold">Fale com um especialista</h3>
+        <p class="text-sm text-slate-600">De segunda a sexta, 9h às 18h.</p>
+        <div class="mt-4 grid gap-2 text-sm">
+          <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-accent"></span>Telefone: <a href="tel:+5521989856421" class="underline">(21) 98985-6421</a></div>
+          <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-accent"></span>E-mail: <a href="mailto:contato@seudominio.com.br" class="underline">contato@seudominio.com.br</a></div>
+          <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-accent"></span>Endereço: Rio de Janeiro - RJ</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-14">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Dúvidas frequentes (FAQ)</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <details class="bg-white rounded-2xl p-5 border">
+          <summary class="font-semibold cursor-pointer">Sou MEI. Posso contratar plano empresarial?</summary>
+          <p class="mt-2 text-slate-600">Sim. MEI pode contratar com CNPJ ativo, respeitando as regras da operadora escolhida (ex.: quantidade mínima de vidas).</p>
+        </details>
+        <details class="bg-white rounded-2xl p-5 border">
+          <summary class="font-semibold cursor-pointer">Quanto tempo leva para ativar o plano?</summary>
+          <p class="mt-2 text-slate-600">A ativação depende da operadora e da documentação. Em média, entre 2 e 10 dias úteis após análise.</p>
+        </details>
+        <details class="bg-white rounded-2xl p-5 border">
+          <summary class="font-semibold cursor-pointer">Posso aproveitar carências já cumpridas?</summary>
+          <p class="mt-2 text-slate-600">Em muitos casos, sim, via portabilidade de carências e/ou campanhas de redução. Verificamos para você.</p>
+        </details>
+        <details class="bg-white rounded-2xl p-5 border">
+          <summary class="font-semibold cursor-pointer">Vocês atendem Pessoa Física?</summary>
+          <p class="mt-2 text-slate-600">Atendemos PF, família e dependentes, com opções regionais e nacionais conforme sua necessidade.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- LGPD -->
+  <section id="lgpd-sec" class="py-10 bg-white border-t">
+    <div class="max-w-7xl mx-auto px-4 text-sm text-slate-600">
+      <h3 class="font-bold">Privacidade e Proteção de Dados (LGPD)</h3>
+      <p class="mt-2">Utilizamos seus dados somente para retorno da cotação e proposta. Não compartilhamos com terceiros sem sua autorização. Você pode solicitar a exclusão a qualquer momento em <a href="mailto:privacidade@seudominio.com.br" class="underline">privacidade@seudominio.com.br</a>.</p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="py-10">
+    <div class="max-w-7xl mx-auto px-4 text-sm text-slate-600 grid md:grid-cols-3 gap-6">
+      <div>
+        <p class="font-semibold">RG Life Consultoria</p>
+        <p class="mt-2">CNPJ: 00.000.000/0001-00</p>
+        <p>Rio de Janeiro - RJ</p>
+      </div>
+      <div>
+        <p class="font-semibold">Contatos</p>
+        <p class="mt-2">WhatsApp: (21) 98985-6421</p>
+        <p>E-mail: contato@seudominio.com.br</p>
+      </div>
+      <div>
+        <p class="font-semibold">Atendimento</p>
+        <p class="mt-2">Seg a Sex, 9h às 18h</p>
+        <p>Consultoria gratuita</p>
+      </div>
+    </div>
+    <div class="mt-6 text-center text-xs text-slate-400">© <span id="year"></span> RG Life Consultoria. Todos os direitos reservados.</div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a id="wpp-float" href="#" aria-label="Falar no WhatsApp" class="fixed bottom-5 right-5 w-14 h-14 rounded-full grid place-items-center text-white bg-green-500 hover:bg-green-600 shadow-lg">
+    <!-- Ícone simples -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M20.52 3.48A11.94 11.94 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.15 1.6 5.96L0 24l6.2-1.62A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.2-3.48-8.52zM12 21.82c-1.94 0-3.84-.54-5.48-1.57l-.39-.24-3.66.96.98-3.56-.25-.4A9.84 9.84 0 0 1 2.18 12C2.18 6.58 6.58 2.18 12 2.18c2.62 0 5.08 1.02 6.94 2.88A9.8 9.8 0 0 1 21.82 12c0 5.42-4.4 9.82-9.82 9.82zm5.64-6.49c-.31-.16-1.83-.9-2.12-1-.29-.11-.5-.16-.7.16-.2.31-.81 1-.99 1.2-.18.2-.36.22-.67.06-.31-.16-1.3-.48-2.48-1.53-.92-.8-1.54-1.78-1.72-2.08-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.54.16-.18.2-.31.31-.52.1-.2.05-.38-.02-.54-.16-.16-.7-1.67-.96-2.29-.25-.61-.52-.53-.7-.54h-.6c-.2 0-.54.08-.83.38-.29.31-1.09 1.07-1.09 2.6 0 1.53 1.12 3.01 1.27 3.21.16.2 2.21 3.36 5.35 4.72.75.32 1.34.5 1.8.64.76.24 1.44.21 1.98.13.6-.1 1.83-.74 2.09-1.46.26-.72.26-1.33.18-1.46-.08-.13-.29-.2-.6-.35z"/></svg>
+  </a>
+
+  <!-- Scripts -->
+  <script>
+    // AJUSTE: coloque aqui seu número WhatsApp no formato 55DDDNUMERO
+    const WPP_NUMBER = '5521989856421'; // EXEMPLO (substitua se necessário)
+
+    // CTA WhatsApp: cria link com mensagem preenchida
+    function buildWppLink(payload) {
+      const base = `https://wa.me/${WPP_NUMBER}`;
+      const text = encodeURIComponent(
+        `Olá! Quero uma cotação de plano de saúde.\n\n` +
+        `Tipo: ${payload.tipo?.toUpperCase() || '-'}\n` +
+        `Nome: ${payload.nome || '-'}\n` +
+        `WhatsApp: ${payload.whatsapp || '-'}\n` +
+        `Documento: ${payload.doc || '-'}\n` +
+        `Vidas: ${payload.vidas || '-'}\n` +
+        `Operadora: ${payload.operadora || 'Sem preferência'}`
+      );
+      return `${base}?text=${text}`;
+    }
+
+    // Máscara simples de telefone
+    const telInput = document.querySelector('input[name="whatsapp"]');
+    telInput?.addEventListener('input', (e) => {
+      let v = e.target.value.replace(/\D/g, '').slice(0,11);
+      if (v.length > 6) e.target.value = `(${v.slice(0,2)}) ${v.slice(2,7)}-${v.slice(7)}`;
+      else if (v.length > 2) e.target.value = `(${v.slice(0,2)}) ${v.slice(2)}`;
+      else e.target.value = v;
+    });
+
+    // Submissão do formulário -> abre WhatsApp
+    const form = document.getElementById('lead-form');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      if (!document.getElementById('lgpd').checked) {
+        alert('Confirme a autorização LGPD para prosseguir.');
+        return;
+      }
+      const wpp = buildWppLink(data);
+      window.open(wpp, '_blank');
+      // Opcional: salvar lead local (poderia integrar com API/Google Sheets)
+      localStorage.setItem('lastLead', JSON.stringify({ ...data, ts: Date.now() }));
+      form.reset();
+    });
+
+    // Botões WhatsApp
+    document.getElementById('cta-wpp-hero')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.open(buildWppLink({ origem: 'hero' }), '_blank');
+    });
+    document.getElementById('cta-wpp-section')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.open(buildWppLink({ origem: 'cta-section' }), '_blank');
+    });
+    document.getElementById('wpp-float')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.open(buildWppLink({ origem: 'float' }), '_blank');
+    });
+
+    // Ano no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Google Tag Manager (opcional) -->
+  <!-- <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-XXXX');</script> -->
+</body>
+</html>
